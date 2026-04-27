@@ -9,7 +9,7 @@ Este documento contém o preenchimento da atividade prática proposta no arquivo
 ## Seção 1 — Identificação do grupo e compreensão do cenário
 
 **1. Informe o nome dos integrantes do grupo e o cenário do laboratório que foi executado.**
-* **Equipe:** [Seu Nome / Engenharia de Dados]
+* **Equipe:** Alessandro Faqueti, Jéssica Silva Costa, Leonardo Souza Santos, Barbara Barreto de Barros, Alisson Rodrigues de Lima
 * **Cenário executado:** Cenário 1 - Canary Deployment (`run_scenario_1_canary.sh`).
 
 **2. Descreva, em suas próprias palavras, qual era o problema central do cenário e qual era o principal risco associado à mudança.**
